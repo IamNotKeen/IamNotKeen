@@ -21,6 +21,16 @@ Most of my client work is private, so the best way to see it is to try the live 
 
 All 14 demos: **[kobzi.dev/en/demos](https://kobzi.dev/en/demos/)**
 
+### Open source
+
+| Project | What it is |
+|---|---|
+| [**tolovkit**](https://github.com/IamNotKeen/tolovkit) | Click and Payme payments for Python: async, typed, FastAPI and aiogram adapters, sandbox scenarios in tests |
+| [**tg-miniapp-starter**](https://github.com/IamNotKeen/tg-miniapp-starter) | Telegram Mini App starter: FastAPI + React + aiogram, initData auth, Docker in one command |
+| [**uztext**](https://github.com/IamNotKeen/uztext) | Uzbek phone numbers (+998) and Latin/Cyrillic transliteration by the official rules |
+
+Small snippets: [gists](https://gist.github.com/IamNotKeen) for Mini App auth, safe broadcasts in aiogram and Payme/Click links.
+
 ### Shipped project
 
 **Xenia Global**: a marketplace for supplements and textiles that runs entirely inside Telegram. Mini App on React, backend on FastAPI with PostgreSQL, Redis and Celery, admin panel, Click payments, delivery with a map, three languages, broadcasts and backups.
