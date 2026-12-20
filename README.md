@@ -27,17 +27,17 @@ All 14 demos: **[kobzi.dev/en/demos](https://kobzi.dev/en/demos/)**
 
 ### What I work with
 
-![Python](https://img.shields.io/badge/Python-160F26?style=flat-square&logo=python&logoColor=FF9A3C)
-![aiogram](https://img.shields.io/badge/aiogram_3-160F26?style=flat-square&logo=telegram&logoColor=FF9A3C)
-![FastAPI](https://img.shields.io/badge/FastAPI-160F26?style=flat-square&logo=fastapi&logoColor=FF9A3C)
-![React](https://img.shields.io/badge/React-160F26?style=flat-square&logo=react&logoColor=FF9A3C)
-![JavaScript](https://img.shields.io/badge/JavaScript-160F26?style=flat-square&logo=javascript&logoColor=FF9A3C)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-160F26?style=flat-square&logo=postgresql&logoColor=FF9A3C)
-![SQLite](https://img.shields.io/badge/SQLite-160F26?style=flat-square&logo=sqlite&logoColor=FF9A3C)
-![Redis](https://img.shields.io/badge/Redis-160F26?style=flat-square&logo=redis&logoColor=FF9A3C)
-![Docker](https://img.shields.io/badge/Docker-160F26?style=flat-square&logo=docker&logoColor=FF9A3C)
-![nginx](https://img.shields.io/badge/nginx-160F26?style=flat-square&logo=nginx&logoColor=FF9A3C)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-160F26?style=flat-square&logo=cloudflare&logoColor=FF9A3C)
+![Python](https://img.shields.io/badge/Python-15171A?style=flat-square&logo=python&logoColor=FF8A1F)
+![aiogram](https://img.shields.io/badge/aiogram_3-15171A?style=flat-square&logo=telegram&logoColor=FF8A1F)
+![FastAPI](https://img.shields.io/badge/FastAPI-15171A?style=flat-square&logo=fastapi&logoColor=FF8A1F)
+![React](https://img.shields.io/badge/React-15171A?style=flat-square&logo=react&logoColor=FF8A1F)
+![JavaScript](https://img.shields.io/badge/JavaScript-15171A?style=flat-square&logo=javascript&logoColor=FF8A1F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15171A?style=flat-square&logo=postgresql&logoColor=FF8A1F)
+![SQLite](https://img.shields.io/badge/SQLite-15171A?style=flat-square&logo=sqlite&logoColor=FF8A1F)
+![Redis](https://img.shields.io/badge/Redis-15171A?style=flat-square&logo=redis&logoColor=FF8A1F)
+![Docker](https://img.shields.io/badge/Docker-15171A?style=flat-square&logo=docker&logoColor=FF8A1F)
+![nginx](https://img.shields.io/badge/nginx-15171A?style=flat-square&logo=nginx&logoColor=FF8A1F)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-15171A?style=flat-square&logo=cloudflare&logoColor=FF8A1F)
 
 - **Bots:** catalogues, carts, bookings, reminders, payments through Telegram (Click, Payme, Uzcard and Humo), admin commands
 - **Mini Apps:** shop and booking screens inside Telegram, fast on cheap phones
@@ -54,6 +54,6 @@ Languages: English, Russian and Uzbek.
 
 ### Contact
 
-[![Website](https://img.shields.io/badge/kobzi.dev-160F26?style=for-the-badge&logo=googlechrome&logoColor=FF9A3C)](https://kobzi.dev/en/)
-[![Telegram](https://img.shields.io/badge/@kobzi__uz-160F26?style=for-the-badge&logo=telegram&logoColor=FF9A3C)](https://t.me/kobzi_uz)
-[![Email](https://img.shields.io/badge/hello@kobzi.dev-160F26?style=for-the-badge&logo=maildotru&logoColor=FF9A3C)](mailto:hello@kobzi.dev)
+[![Website](https://img.shields.io/badge/kobzi.dev-15171A?style=for-the-badge&logo=googlechrome&logoColor=FF8A1F)](https://kobzi.dev/en/)
+[![Telegram](https://img.shields.io/badge/@kobzi__uz-15171A?style=for-the-badge&logo=telegram&logoColor=FF8A1F)](https://t.me/kobzi_uz)
+[![Email](https://img.shields.io/badge/hello@kobzi.dev-15171A?style=for-the-badge&logo=maildotru&logoColor=FF8A1F)](mailto:hello@kobzi.dev)
